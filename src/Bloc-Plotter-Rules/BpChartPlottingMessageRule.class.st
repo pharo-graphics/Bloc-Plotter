@@ -73,6 +73,12 @@ BpChartPlottingMessageRule class >> plottingSelectors [
 	     #scatterX:y: #stackPlotX:ys: #stairs: #stairs:edges: #stem: #stemLocations:heads: #violinPlot: #violinPlot:positions: )
 ]
 
+{ #category : 'accessing' }
+BpChartPlottingMessageRule class >> ruleName [
+
+	^ 'Plotting message of BpChart'
+]
+
 { #category : 'manifest' }
 BpChartPlottingMessageRule class >> uniqueIdentifierName [
 	"This name should be unique and should change only when the rule completely changes semantics."
@@ -113,10 +119,4 @@ BpChartPlottingMessageRule >> isSentToAnArtistClass: aMessageNode in: aMethod [
 BpChartPlottingMessageRule >> rationale [
 
 	^ 'The plotting messages of BpChart (plotX:y:, hist:, barX:height:...) duplicate the creation of the artists and will be removed. Create the artist with its class (BpLine x:y:, BpBarPlot barX:height:...), usually through an instance method of the artist class, and add it to the chart with addArtist:.'
-]
-
-{ #category : 'accessing' }
-BpChartPlottingMessageRule >> ruleName [
-
-	^ 'Plotting message of BpChart'
 ]
