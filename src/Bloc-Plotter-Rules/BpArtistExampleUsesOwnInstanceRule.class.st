@@ -62,6 +62,12 @@ BpArtistExampleUsesOwnInstanceRule class >> instanceRule [
 	^ self new
 ]
 
+{ #category : 'accessing' }
+BpArtistExampleUsesOwnInstanceRule class >> ruleName [
+
+	^ 'Example of an artist without an instance method of its class'
+]
+
 { #category : 'manifest' }
 BpArtistExampleUsesOwnInstanceRule class >> uniqueIdentifierName [
 	"This name should be unique and should change only when the rule completely changes semantics."
@@ -108,12 +114,6 @@ BpArtistExampleUsesOwnInstanceRule >> isInstanceMethod: aMethod [
 BpArtistExampleUsesOwnInstanceRule >> rationale [
 
 	^ 'The examples of an artist (a subclass of BpArtist) document it: they build their charts and figures on the instance methods (instance... or <sampleInstance>) that the artist class defines, not on instances of BpFigure or BpChart.'
-]
-
-{ #category : 'accessing' }
-BpArtistExampleUsesOwnInstanceRule >> ruleName [
-
-	^ 'Example of an artist without an instance method of its class'
 ]
 
 { #category : 'private - testing' }
